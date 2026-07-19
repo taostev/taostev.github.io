@@ -1,38 +1,31 @@
 ---
-title: Hello World
+title: 你好，世界
+date: 2025-06-06 15:29:31
+updated: 2026-07-19 18:00:00
+categories:
+  - 随笔
+tags:
+  - 博客
+  - Hexo
 ---
-Welcome to [Hexo](https://hexo.io/)! This is your very first post. Check [documentation](https://hexo.io/docs/) for more info. If you get any problems when using Hexo, you can find the answer in [troubleshooting](https://hexo.io/docs/troubleshooting.html) or you can ask me on [GitHub](https://github.com/hexojs/hexo/issues).
 
-## Quick Start
+欢迎来到 **tosjob** 的博客。
 
-### Create a new post
+这里会陆续记录学习笔记、项目踩坑与一些技术思考。站点基于 [Hexo](https://hexo.io/) 与 [Fluid](https://hexo.fluid-dev.com/) 主题搭建，托管在 GitHub Pages。
 
-``` bash
-$ hexo new "My New Post"
+## 你可以在这里找到
+
+- 编程与工程实践
+- 安全相关学习笔记
+- 项目复盘与工具使用心得
+
+## 本地预览
+
+```bash
+npm install
+npm run server
 ```
 
-More info: [Writing](https://hexo.io/docs/writing.html)
+浏览器打开 `http://localhost:4000` 即可。
 
-### Run server
-
-``` bash
-$ hexo server
-```
-
-More info: [Server](https://hexo.io/docs/server.html)
-
-### Generate static files
-
-``` bash
-$ hexo generate
-```
-
-More info: [Generating](https://hexo.io/docs/generating.html)
-
-### Deploy to remote sites
-
-``` bash
-$ hexo deploy
-```
-
-More info: [Deployment](https://hexo.io/docs/one-command-deployment.html)
+有问题欢迎通过 [GitHub](https://github.com/taostev) 交流。
