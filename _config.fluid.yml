@@ -25,6 +25,9 @@ navbar:
     - { key: "archive", link: "/archives/", icon: "iconfont icon-archive-fill" }
     - { key: "category", link: "/categories/", icon: "iconfont icon-category-fill" }
     - { key: "tag", link: "/tags/", icon: "iconfont icon-tags-fill" }
+    - { key: "daily-github", link: "/daily/github/", name: "GitHub 趋势" }
+    - { key: "daily-markets", link: "/daily/markets/", name: "AI 股市" }
+    - { key: "daily-videos", link: "/daily/videos/", name: "视频精选" }
     - { key: "about", link: "/about/", icon: "iconfont icon-user-fill" }
 
 search:
