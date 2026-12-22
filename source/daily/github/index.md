@@ -8,17 +8,17 @@ comments: false
 
 ## 今日前十
 
-榜单读取：2026-12-21（北京时间）。按 [GitHub Trending 日榜](https://github.com/trending) 原始顺序，新增星数为榜单显示值，并非按星数重新排序。
+榜单读取：2026-12-22（北京时间）。按 [GitHub Trending 日榜](https://github.com/trending) 原始顺序，新增星数为榜单显示值，并非按星数重新排序。
 
 | 排名 | 项目 | 今日新增 ⭐ | 简介 |
 |---:|---|---:|---|
-| 1 | [google/GNM](https://github.com/google/GNM) | 1,240 | 参数化人体模型项目，首个组件以头部建模为主。 |
-| 2 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 327 | 把智能体知识打包为可携带、可按版本引用的资料，通过本地 MCP 读取。 |
-| 3 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 1,369 | 用代码编排动态设计和产品发布短片，便于重复生成与修改。 |
-| 4 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 57 | 定义智能体与前端交互的协议，帮助界面接收运行状态和流式事件。 |
-| 5 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | 180 | 用 Rust 实现的编程代理运行框架，面向多代理开发流程。 |
-| 6 | [antirez/ds4](https://github.com/antirez/ds4) | 202 | 面向 DeepSeek 4 Flash 和 Pro 的本地推理引擎，支持 Metal、CUDA 和 ROCm。 |
-| 7 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 613 | 整理适用于多种编程代理的技能目录，提供本地查找和预览。 |
-| 8 | [google-research/harness2](https://github.com/google-research/harness2) | 352 | 研究如何在未见过的任务中迭代代理的运行配置与工具指引。 |
-| 9 | 不推荐 | 188 | 该条为攻击自动化工具，不提供项目链接或使用介绍。 |
-| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 533 | 用 Rust 构建的本地优先会议记事工具，以 SQLite 保存记录。 |
+| 1 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 753 | 面向多种编程智能体的技能目录，支持本地发现与计划预览。 |
+| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 1,926 | 通过代码编排动态设计和产品发布短片。 |
+| 3 | [google/GNM](https://github.com/google/GNM) | 1,839 | 参数化人体建模与感知生态，首个组件聚焦头部。 |
+| 4 | 不推荐 | 1,134 | 该条为攻击自动化相关工具，不提供项目链接或使用介绍。 |
+| 5 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 1,640 | 本地语音制作工具，面向配音、音频转录和有声内容制作。 |
+| 6 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 793 | 本地优先的智能会议记事工具，使用 SQLite 和 Rust。 |
+| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 311 | 面向交易研究的个人智能体项目，榜单收录不代表交易建议。 |
+| 8 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | 678 | 面向大语言模型的安全评估软件，用于发现潜在安全缺陷。 |
+| 9 | [scenario-labs/skills](https://github.com/scenario-labs/skills) | 115 | 面向图片、视频、音频和三维内容生产的智能体技能合集。 |
+| 10 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 616 | 面向编程智能体的工作流程配置，包含技能、记忆与研究流程。 |
