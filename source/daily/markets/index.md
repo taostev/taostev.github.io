@@ -9,30 +9,30 @@ comments: false
 以下是最近已核实交易日的常规时段收盘，不含盘后。不构成投资建议。
 
 <!-- BEGIN CN -->
-## A 股 · 2026-12-21
+## A 股 · 2026-12-28
 
 | 指数 | 收盘 | 涨跌 |
 | --- | ---: | ---: |
-| 上证指数 | 3,624.26 | +0.12% |
-| 深证成指 | 10,833.03 | +1.03% |
-| 创业板指 | 2,365.32 | +1.15% |
-| 科创50 | 1,329.98 | −1.04% |
+| 上证指数 | 3,553.67 | −0.11% |
+| 深证成指 | 10,274.88 | −0.34% |
+| 创业板指 | 2,194.40 | +0.23% |
+| 科创50 | 1,212.07 | −1.83% |
 
-**AI 观察：** 网络安全股走强，但科创板多数半导体股下跌。创业板指数上涨，不意味着 AI 芯片方向同步走强。
+**AI 观察：** 代表性芯片股表现偏弱：中芯国际跌 5.15%，寒武纪跌 1.64%。光模块方向的中际旭创涨 2.01%、新易盛涨 0.91%，算力硬件内部出现分化。以上为个股表现，不代表整个板块。
 
-来源：[东方财富收盘点位](https://www.eastmoney.com/?code=000809) · [科创板日报 15:04 收评](https://api3.cls.cn/share/subject/2173?app=stib&os=android&selected=&source=&sv=141) · [财闻收盘报道](https://finance.eastmoney.com/a/202612213960186339.html)
+来源：[腾讯证券指数行情](https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sh000688) · [腾讯证券个股行情](https://qt.gtimg.cn/q=sh688981,sh688256,sz300308,sz300502)（北京时间 15:32 左右核验）
 <!-- END CN -->
 
 <!-- BEGIN US -->
-## 美股 · 2026-12-21（纽约时间）
+## 美股 · 2026-12-24（纽约时间）
 
 | 指数 | 收盘 | 涨跌 |
 | --- | ---: | ---: |
-| 道琼斯工业平均指数 | 49,799.83 | +0.45% |
-| 标普500 | 7,349.16 | +0.66% |
-| 纳斯达克综合指数 | 25,017.28 | +0.52% |
+| 道琼斯工业平均指数 | 50,539.15 | +0.86% |
+| 标普500 | 7,430.92 | +0.71% |
+| 纳斯达克综合指数 | 25,187.15 | +0.63% |
 
-**AI 观察：** 微软上涨约 1.5%，而费城半导体指数下跌约 0.7%；博通上涨 2.4%，美光走弱。科技股和算力硬件表现分化。
+**AI 观察：** 英伟达上涨约 0.7%，而 Marvell 下跌约 2.4%，AI 芯片股走势不一。平安夜常规交易时段提前至纽约时间 13:00 收盘，交易量偏低，12 月 25 日圣诞节休市，因此保留 24 日收盘数据。
 
-来源：[路透收盘稿](https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/) · [美联社指数快报](https://apnews.com/article/wall-street-stocks-dow-nasdaq-716b4025c51d5d07e58a6dbe9dd2dd18)
+来源：[路透社收盘报道](https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746) · [路透社芯片股收盘观察](https://wzuu.com/2026/12/24/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment/) · [美联社假日收盘快报](https://apnews.com/article/dcbd87ad2f33878336d558458af1d023)
 <!-- END US -->

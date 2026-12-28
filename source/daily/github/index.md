@@ -8,17 +8,17 @@ comments: false
 
 ## 今日前十
 
-榜单读取：2026-12-22（北京时间）。按 [GitHub Trending 日榜](https://github.com/trending) 原始顺序，新增星数为榜单显示值，并非按星数重新排序。
+榜单读取：2026-12-28（北京时间）。按 [GitHub Trending 日榜](https://github.com/trending) 原始顺序，新增星数为榜单显示值，并非按星数重新排序。
 
 | 排名 | 项目 | 今日新增 ⭐ | 简介 |
 |---:|---|---:|---|
-| 1 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 753 | 面向多种编程智能体的技能目录，支持本地发现与计划预览。 |
-| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 1,926 | 通过代码编排动态设计和产品发布短片。 |
-| 3 | [google/GNM](https://github.com/google/GNM) | 1,839 | 参数化人体建模与感知生态，首个组件聚焦头部。 |
-| 4 | 不推荐 | 1,134 | 该条为攻击自动化相关工具，不提供项目链接或使用介绍。 |
-| 5 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 1,640 | 本地语音制作工具，面向配音、音频转录和有声内容制作。 |
-| 6 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 793 | 本地优先的智能会议记事工具，使用 SQLite 和 Rust。 |
-| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 311 | 面向交易研究的个人智能体项目，榜单收录不代表交易建议。 |
-| 8 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | 678 | 面向大语言模型的安全评估软件，用于发现潜在安全缺陷。 |
-| 9 | [scenario-labs/skills](https://github.com/scenario-labs/skills) | 115 | 面向图片、视频、音频和三维内容生产的智能体技能合集。 |
-| 10 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 616 | 面向编程智能体的工作流程配置，包含技能、记忆与研究流程。 |
+| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 1,579 | 用 AI 筛选、整理新闻，构建个人资讯雷达。 |
+| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 770 | 面向智能体的二维游戏美术制作技能，覆盖角色、动作和场景。 |
+| 3 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 1,913 | 为智能体提供多个社交、视频与代码平台的内容检索接口。 |
+| 4 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | 675 | 面向职业社交平台的内容撰写、分析与发布流程技能。 |
+| 5 | [google/or-tools](https://github.com/google/or-tools) | 649 | 谷歌的运筹优化工具库，适合求解约束、路径和调度问题。 |
+| 6 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 963 | 将复杂 PDF 和 Office 文档解析为适合模型处理的 Markdown 或 JSON。 |
+| 7 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | 504 | 用于构建和复现 Gemini 模型演示的技能、提示词与脚本。 |
+| 8 | [openai/whisper](https://github.com/openai/whisper) | 204 | 通用语音识别与转录模型，基于大规模弱监督数据训练。 |
+| 9 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 227 | 面向智能体的 Chromium 浏览器环境管理项目；不建议用于规避平台限制。 |
+| 10 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | 1,529 | 尝试以开源方式重建通用软件的集合项目。 |
